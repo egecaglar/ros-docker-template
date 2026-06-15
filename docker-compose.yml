@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    command: sleep infinity
+    environment:
+      - DISPLAY=docker.for.mac.host.internal:0
+      - QT_X11_NO_MITSHM=1
+    volumes:
+      - .:/root/host
+    network_mode: host
