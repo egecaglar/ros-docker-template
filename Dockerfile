@@ -17,7 +17,4 @@ RUN apt-get install -y \
     python3-rosdep \
     python3-rosinstall-generator \
     python3-catkin-pkg \
-    python3-catkin-pkg-modules \
-    ros-humble-navigation2 \
-    ros-humble-nav2-bringup \
-    ros-humble-nav2-minimal-tb*
+    python3-catkin-pkg-modules
